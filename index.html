@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Saavi Foods | सावी फुड्स</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #fffaf0;
+            color: #333;
+        }
+
+        header {
+            background: #702d20;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin: 5px;
+        }
+
+        nav {
+            background: #3e241c;
+            padding: 16px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        .hero {
+            background: #f5dfbd;
+            padding: 65px 20px;
+            text-align: center;
+        }
+
+        .hero h2 {
+            color: #702d20;
+            font-size: 32px;
+        }
+
+        .products {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .product-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .product {
+            background: white;
+            width: 220px;
+            padding: 22px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px #ddd;
+        }
+
+        .product h3 {
+            color: #702d20;
+        }
+
+        .contact {
+            background: #702d20;
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .contact a {
+            display: inline-block;
+            background: white;
+            color: #702d20;
+            padding: 14px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #3e241c;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            .product {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>सावी फुड्स</h1>
+        <h2>SAAVI FOODS</h2>
+        <p>कोकणातील अस्सल चव, आता तुमच्या घरी!</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>स्वागत आहे सावी फुड्समध्ये!</h2>
+        <p>Authentic Traditional Taste of Maharashtra</p>
+        <p>गुणवत्ता, चव आणि विश्वास!</p>
+    </section>
+
+    <section class="products" id="products">
+
+        <h2>खास कोकणातील चवीचे</h2>
+
+        <div class="product-list">
+
+            <div class="product">
+                <h3>कोकम सरबत</h3>
+                <p>Kokum Sharbat</p>
+                <p>500 ml</p>
+            </div>
+
+            <div class="product">
+                <h3>कोकम आगळ</h3>
+                <p>Kokum Aagal</p>
+                <p>500 ml</p>
+            </div>
+
+            <div class="product">
+                <h3>आवळा सरबत</h3>
+                <p>Amla Sharbat</p>
+                <p>500 ml</p>
+            </div>
+
+            <div class="product">
+                <h3>जांभूळ सरबत</h3>
+                <p>Jamun Sharbat</p>
+                <p>750 ml</p>
+            </div>
+
+            <div class="product">
+                <h3>कैरी पन्ह</h3>
+                <p>Raw Mango Panna</p>
+                <p>500 ml</p>
+            </div>
+
+            <div class="product">
+                <h3>मॅंगो पल्प</h3>
+                <p>Mango Pulp</p>
+                <p>500 ml</p>
+            </div>
+
+            <div class="product">
+                <h3>आंबा पोळी</h3>
+                <p>Mango Poli</p>
+                <p>100 g</p>
+            </div>
+
+            <div class="product">
+                <h3>फणस पोळी</h3>
+                <p>Jackfruit Poli</p>
+                <p>100 g</p>
+            </div>
+
+            <div class="product">
+                <h3>गोड कोकम</h3>
+                <p>Sweet Kokum</p>
+                <p>100 g</p>
+            </div>
+
+            <div class="product">
+                <h3>सांडगी मिरची</h3>
+                <p>Sandgi Mirchi</p>
+                <p>50 g</p>
+            </div>
+
+            <div class="product">
+                <h3>ताक मिरची</h3>
+                <p>Tak Mirchi</p>
+                <p>100 g</p>
+            </div>
+
+            <div class="product">
+                <h3>रवा शेवई</h3>
+                <p>Rava Shevai</p>
+                <p>200 g</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="hero" id="about">
+        <h2>आमच्याबद्दल</h2>
+        <p>
+            सावी फुड्समध्ये आपले स्वागत आहे!
+            पारंपरिक चव आणि दर्जेदार खाद्यपदार्थ
+            ग्राहकांपर्यंत पोहोचवणे हे आमचे ध्येय आहे.
+        </p>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>आमच्याशी संपर्क साधा</h2>
+        <p>तुमच्या ऑर्डरसाठी आजच संपर्क करा!</p>
+
+        <a href="https://wa.me/91YOURNUMBER">
+            WhatsApp वर ऑर्डर करा
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 Saavi Foods</p>
+        <p>सावी फुड्स – अस्सल चवीचा विश्वास!</p>
+    </footer>
+
+</body>
+</html>
